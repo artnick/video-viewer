@@ -1,0 +1,11 @@
+.mobile-feed {
+  height: 100%;
+  overflow-y: scroll;
+  scroll-snap-type: y mandatory;
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.mobile-feed::-webkit-scrollbar {
+  display: none;
+}
